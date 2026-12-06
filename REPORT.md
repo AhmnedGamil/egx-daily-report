@@ -1,6 +1,6 @@
 # EGX Daily Report
 
-Updated: 2026-12-05 18:07 UTC
+Updated: 2026-12-06 15:58 UTC
 
 Data: Yahoo Finance (may be delayed or incomplete). Not investment advice.
 
